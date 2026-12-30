@@ -102,6 +102,8 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 **Vague verdicts.** "DDR4 is the part that hurts," "This is where it falls apart," "That is the catch." Replace the verdict with the specific mechanism or consequence already in the draft. "DDR4 is the part that hurts. 128GB DDR4 buys capacity, not bandwidth." becomes "DDR4's dual-channel bandwidth limits decode speed, so 128GB adds capacity without adding bandwidth." If the draft supplies no mechanism or consequence, ask the writer instead of inventing one.
 
+**Vacuous benefits.** "and you keep the second slot free," "so you keep your options open," "which gives you room to grow." Delete clauses that state an automatic consequence or a benefit with no concrete capability, cost, or constraint. "It does 300-400 tok/s in Basalt, and you keep the second slot free." becomes "It does 300-400 tok/s in Basalt." If the upgrade path matters, name the step: "The x8/x8 board leaves a second slot for another 5060 Ti."
+
 **Boundary-flagging qualifiers.** Cut clauses that announce a caveat, a limit, or a plain statement instead of stating it: "and I want to mark that boundary plainly," "to be precise here," "let me be clear on the scope." Keep the caveat itself and delete the announcement. "One finding from my testing does not explain your run, and I want to mark that boundary plainly" becomes "One finding from my testing does not explain your run."
 
 **Caveat pile-up.** Two or more sentences that restate the same limitation. State the limit once, next to the claim it limits, then delete the rest. Test: if two sentences deliver the same caveat, cut one. If a second sentence adds no new limitation, hardware, row, or number, remove it.

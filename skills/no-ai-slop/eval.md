@@ -40,13 +40,14 @@ For detect requests, make sure the response names each pattern found with a quot
 3. Are importance puffery and weasel attribution replaced with plain facts and named sources, or flagged for the user when no source exists?
 4. Is interpretive metadiscourse removed, including authorial metacommentary, summary verbs such as "It shows..." and "This tells us," boundary-flagging qualifiers, reader guidance, emphasis markers, and redundant glossing?
 5. Are vague verdicts such as "the part that hurts" replaced with the specific mechanism or consequence, or flagged when the draft supplies none?
-6. Is each caveat stated once next to the claim it limits, with restated limitations and repeated negative verdicts cut?
-7. Are fake-profound kicker lines deleted instead of rewritten into better metaphors?
-8. Are summary-recap endings cut so the piece ends on a concrete point, takeaway, or next action?
-9. Is formatting slop removed: emoji headings, decorative bold, bullets that should be prose, headers over tiny sections?
-10. Are colons sentence case unless grammar, a proper noun, a title, or code requires otherwise?
-11. Are em dashes used sparingly: usually none in short copy, and only 1-2 in longer drafts when they clearly help?
-12. Are manufactured enthusiasm, assistant sign-offs, hedging stacks, and list ceremony removed?
+6. Are vacuous benefits such as "and you keep the second slot free" cut unless they name a concrete capability, cost, or constraint?
+7. Is each caveat stated once next to the claim it limits, with restated limitations and repeated negative verdicts cut?
+8. Are fake-profound kicker lines deleted instead of rewritten into better metaphors?
+9. Are summary-recap endings cut so the piece ends on a concrete point, takeaway, or next action?
+10. Is formatting slop removed: emoji headings, decorative bold, bullets that should be prose, headers over tiny sections?
+11. Are colons sentence case unless grammar, a proper noun, a title, or code requires otherwise?
+12. Are em dashes used sparingly: usually none in short copy, and only 1-2 in longer drafts when they clearly help?
+13. Are manufactured enthusiasm, assistant sign-offs, hedging stacks, and list ceremony removed?
 
 ## Structural patterns
 
@@ -72,6 +73,7 @@ Run every search on the edited draft before the final read. Treat each hit as a 
 8. Repeated sentence shapes: compare the first three words of every sentence. Flag repeated openings and any run of three or more sentences under 12 words, especially when two end in a negation or verdict. Vary only the shape the point needs and keep voice-driven fragments that pass the editing principles.
 9. Empty credibility adjectives: search case-insensitively for `\b(?:real|genuine|proper|true|actual|serious)\b`. Judge every hit in context and cut the ones that only insist the noun is legitimate. Keep concrete contrasts such as real versus virtual, real-time, actual versus expected, true or false, a proper subset, and a serious injury.
 10. Vague placeholder nouns: search case-insensitively for `\bcore\b` and `\b(?:element|factor|aspect|piece)\b`. Judge every hit in context and replace vague uses with the concrete noun. Keep core where it names a literal CPU, GPU, or Tensor core.
+11. Vacuous benefits: search case-insensitively for `\b(?:and|so)\s+you\s+(?:keep|get|have|still\s+have|preserve)\b` and `\b(?:which|so)\s+(?:gives?|leaves?)\s+you\b`. Cut clauses that add no concrete capability, cost, or constraint. Keep clauses that name a specific capability or upgrade step.
 
 ## Final read
 
