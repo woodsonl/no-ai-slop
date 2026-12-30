@@ -76,6 +76,7 @@ It also checks the fundamentals: lead with the point when that helps, use active
 - [`SKILL.md`](skills/no-ai-slop/SKILL.md) contains the editing rules and workflow.
 - [`eval.md`](skills/no-ai-slop/eval.md) contains the checks the skill runs on its work.
 - [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json) contains the ChatGPT and Codex plugin metadata.
+- [`lint_docs.py`](scripts/lint_docs.py) checks the skill docs against mechanical rules.
 - [`build_plugin.py`](scripts/build_plugin.py) builds and validates the plugin package.
 
 No AI Slop is also available as a plugin in ChatGPT.

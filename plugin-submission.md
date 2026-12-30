@@ -27,4 +27,6 @@ Peter uses it during the middle 50% of his writing process to improve spelling, 
 
 ## Release notes
 
+Version 1.0.7 adds rules and mechanical searches for trailing negation, caveat pile-up, vague verdicts, empty credibility adjectives, and vague placeholder nouns.
+
 Version 1.0.6 uses the new supplied No AI Slop logo, simplifies both starter prompts, and expands the directory description with concrete examples of the patterns it removes. The plugin includes edit and detect modes, voice-preserving instructions, self-checking evals, and no external server or authentication.
