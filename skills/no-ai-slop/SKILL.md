@@ -24,15 +24,15 @@ If the goal is unclear, ask what the reader should think, feel, or do after read
 ## Editing principles
 
 - **Preserve the writer's real voice.** First notice the draft's vocabulary, cadence, bluntness, humor, uncertainty, digressions, and level of polish. Keep the traits that feel personal to the writer. Do not make every paragraph equally tidy or rewrite distinctive lines merely for consistency.
-- **Lock the pronoun pattern.** Copy the draft's first-person pattern exactly. A draft in singular first person stays singular. Never introduce plural first-person pronouns that the draft does not use, and switch any that appear to the draft's own pattern. "We found a regression in our tests" becomes "I found a regression in my tests" when the draft speaks as I.
-- **Make the minimum effective edit.** Fix AI patterns, errors, repetition, and unclear passages. Leave strong human sentences alone. A rough draft with a real voice should still sound like the same person after editing.
+- **Lock the pronoun pattern.** Copy the draft's first-person pattern exactly. A draft in singular first person stays singular. Never introduce plural editorial first-person pronouns that the draft does not use, and switch editorial uses to the draft's own pattern, adjusting verb agreement when switching. Keep plural forms that accurately attribute a joint or team action, and leave direct quotations untouched. "We found a regression in our tests" becomes "I found a regression in my tests" when the draft speaks as I.
+- **Make the minimum effective edit.** Fix AI patterns, errors, repetition, and unclear passages. Leave strong human sentences alone. A rough draft with a real voice should still sound like the same person after editing. When the source has no distinctive voice to preserve, such as generated draft text, delete redundant framing and whole sentences instead of preserving the structure.
 - **Lead with the point when the setup adds nothing.** Cut generic throat-clearing. Keep a personal aside, story, or admission when it creates context, tension, or character.
 - **Front-load only when it improves clarity.** Put conclusions early when that helps the reader. Do not force every section and paragraph into the same point-detail-background shape.
 - **Keep the user's meaning.** Don't invent claims, examples, stats, or opinions. If something is unclear, ask.
 - **Freeze protected content in technical drafts.** Keep numbers, units, citations, code, identifiers, and established terms identical unless the user asked to edit them. A suspected error inside protected content gets flagged, not silently fixed.
 - **Keep hedges and negation exact.** Do not turn may or suggests into does or proves, and do not turn a scoped claim into a general one. Thinning a hedge stack keeps one hedge.
 - **Flag substance, do not fix it silently.** A claim that looks wrong gets flagged for the writer. Deleting, weakening, or strengthening the claim needs a substantive editing request.
-- **Compare against the original before finishing.** Re-read the edit beside the source and revert any line whose meaning shifted, including pronoun antecedents and citation scope.
+- **Compare against the original before finishing.** Re-read the edit beside the source and revert any line whose meaning shifted, including pronoun antecedents and citation scope. Proofread the result for grammar and agreement after cuts.
 - **Open it up, don't dumb it down.** Keep the substance, nuance, and precision. Strip out only what makes it hard to read: jargon, long sentences, abstract nouns, and tangled structure.
 - **Use active voice.** "The team shipped it Tuesday" beats "the decision emerged." Never let inanimate things do human verbs.
 - **Make every sentence earn its place.** Cut empty qualifiers and throat-clearing. Keep phrases such as "I think," "maybe," or "to be honest" when they express real uncertainty, self-awareness, or the writer's spoken rhythm.
@@ -48,7 +48,7 @@ If the goal is unclear, ask what the reader should think, feel, or do after read
 
 ## Signs you over-edited
 
-Cutting slop and cutting the writer are easy to confuse. Re-read the edit against the original. Any of these means you flattened it, and the fix is to restore the original line, not to write a better version of it.
+Cutting slop and cutting the writer are easy to confuse. Re-read the edit against the original. Any of these means you flattened the writer's voice, and the fix is to restore the original line, not to write a better version of it. Apply these checks to writing with a human voice to preserve. Generated drafts that have no voice to preserve should lose redundant framing and whole sentences.
 
 - Every paragraph came out about the same length.
 - An unusual word became the common synonym, with no rule behind the swap.
@@ -72,6 +72,10 @@ Redundant modifiers: very unique, completely finished, absolutely essential, ext
 
 Often-empty adverbs: just, literally, honestly, simply, actually, truly, fundamentally, importantly, crucially, inherently, inevitably. Cut them when they add nothing. Keep them when they carry emphasis, uncertainty, contrast, or the writer's natural spoken rhythm. "Just two people showed up" keeps just. "I just wanted to check in" does not.
 
+Empty credibility adjectives: real, genuine, proper, true, actual, serious. Cut them when they only insist the noun is legitimate: "a real 32GB card" becomes "a 32GB card"; "a board with real x8/x8" becomes "a board with x8/x8"; "genuine x8/x8" becomes "x8/x8"; "proper bifurcation" becomes "bifurcation"; "true dual-GPU" becomes "dual-GPU." Keep the adjective only when it draws a concrete contrast, such as real versus virtual, real-time, actual versus expected, true or false, a proper subset, or a serious injury.
+
+Vague placeholder nouns such as core, element, factor, aspect, and piece. Cut them when a concrete noun names the actual subject: "Its Q4 core is about 25GB" becomes "Its Q4 model is about 25GB." Keep core where it names a literal hardware core, such as a CPU core, GPU core, or Tensor core.
+
 Often-empty phrases: it's worth noting, it's important to note, at the end of the day, when it comes to, at its core, in today's world, in the age of, in the world of, the reality is, the truth is, in terms of, with regard to, in order to, going forward, in this article, let's dive in. Cut them when they delay the point. Keep an occasional phrase when it is part of the writer's recognizable voice and the sentence still earns its place.
 
 ## Patterns to cut
@@ -79,6 +83,8 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 These patterns are defaults, not overrides. Where a pattern below conflicts with the editing principles above, the principles win: keep the line when it carries the writer's real voice.
 
 **Binary contrasts.** "This is not X. It's Y." / "The question isn't X, it's Y." / "It's not just X but Y." State Y directly. "The question isn't the model. It's the eval." becomes "The eval matters more than the model."
+
+**Trailing negation tags.** "X, not Y," "not a clean comparison," "not apples-to-apples," "not a fair comparison." Delete the tag. If a fact disappears, name the missing hardware, row, or number instead. "Those are Basalt runs, not llama.cpp" becomes "Those are Basalt runs," because naming the runtime already rules out llama.cpp. "128GB DDR4 buys capacity, not bandwidth" becomes "128GB DDR4 adds capacity; bandwidth stays the same."
 
 **Throat-clearing openers.** "Here's the thing," "Here's what I mean," "Let me be clear," "I'll be honest," "The uncomfortable truth is." Cut them and state the point.
 
@@ -92,9 +98,15 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 **Importance puffery.** "Stands as a testament," "marks a pivotal moment," "plays a vital role," "solidifies its position," "underscores its significance." State the fact and let the reader judge whether it matters. "The launch marks a pivotal moment for the company" becomes "The launch is the company's first paid product."
 
-**Interpretive metadiscourse.** Cut lines that step outside the subject to tell the reader what to notice, how much weight to give it, or how to interpret the prose: "That last part matters more than it sounds," "The key point is," "As you can see," "This distinction matters," and redundant "In other words." If the point is clear, delete the aside. Otherwise, replace it with support or facts already in the content.
+**Interpretive metadiscourse.** Cut lines that step outside the subject to tell the reader what to notice, how much weight to give it, or how to interpret the prose: "That last part matters more than it sounds," "The key point is," "As you can see," "This distinction matters," "It shows what X can do," "This tells us," "which makes it a strong choice," and redundant "In other words." If the point is clear, delete the aside. Otherwise, replace it with support or facts already in the content.
+
+**Vague verdicts.** "DDR4 is the part that hurts," "This is where it falls apart," "That is the catch." Replace the verdict with the specific mechanism or consequence already in the draft. "DDR4 is the part that hurts. 128GB DDR4 buys capacity, not bandwidth." becomes "128GB DDR4 adds capacity; bandwidth stays the same." If the draft supplies no mechanism or consequence, ask the writer instead of inventing one.
+
+**Vacuous benefits.** "and you keep the second slot free," "so you keep your options open," "which gives you room to grow." Delete clauses that state an automatic consequence or a benefit with no concrete capability, cost, or constraint. "One card does 300-400 tok/s in Basalt, and you keep the second slot free" becomes "One card does 300-400 tok/s in Basalt," because one card already leaves the second slot free. If the draft names an upgrade path, state the step: "The x8/x8 board leaves a second slot for another 5060 Ti."
 
 **Boundary-flagging qualifiers.** Cut clauses that announce a caveat, a limit, or a plain statement instead of stating it: "and I want to mark that boundary plainly," "to be precise here," "let me be clear on the scope." Keep the caveat itself and delete the announcement. "One finding from my testing does not explain your run, and I want to mark that boundary plainly" becomes "One finding from my testing does not explain your run."
+
+**Caveat pile-up.** Two or more sentences that restate the same limitation. State the limit once, next to the claim it limits, then delete the rest. Test: if two sentences deliver the same caveat, cut one. If a second sentence adds no new limitation, hardware, row, or number, remove it.
 
 **Weasel attribution.** "Experts agree," "industry reports suggest," "many argue," "widely regarded as," "studies show." Name the source or cut the claim. If the user has no source, ask instead of inventing one.
 
@@ -124,6 +136,14 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 **Em dashes.** Do not use them as a default rhythm crutch. In short copy, use none. In longer drafts, 1-2 are fine if they clearly beat commas, periods, or parentheses. Remove clusters and decorative dashes.
 
+## Worked example
+
+Bad: "Those are Basalt runs with its own NVFP4/MXFP4 packs and drafters, not llama.cpp. Basalt is Blackwell-only, so no R9700 and no Strix Halo on that list. It shows what the 5060 Ti can do with supported packs, not a clean GPU comparison."
+
+Better: "The 5060 Ti runs use Basalt and its own NVFP4/MXFP4 packs and drafters. Basalt only runs on Blackwell, so the list has no R9700 or Strix Halo rows."
+
+The bad version circles the same limitation three times: first through "not llama.cpp," then through the missing R9700 and Strix Halo rows, then through "not a clean GPU comparison." Its last sentence interprets the rows instead of adding a fact, and the singular "its" has no clear antecedent. The edit keeps the facts and drops the repeated caveat and interpretive tail.
+
 ## Structural patterns
 
 Word choice is the surface. AI writing also has a shape: how information is presented, in what order, with what evidence, and in what voice. The shape survives rewording. SlopShape (Madler, 2026; https://arxiv.org/html/2609.15369v3), a replication of StoryScope on commercial blog posts, identified AI-generated posts from structural features alone at 97.0 macro-F1, and detection barely moved (96.1) after every AI post was reworded by its own model. Check the whole piece against these patterns after the pattern pass, in edit and detect modes alike. Fixes cut signposts and reorder what the draft already contains; they never add facts.
@@ -149,6 +169,6 @@ One study feature is deliberately excluded: a mechanism-explanation stage leaned
 1. Read the full draft before editing.
 2. Identify the core point and the voice traits to preserve: vocabulary, cadence, bluntness, humor, uncertainty, digressions. If you cannot identify the core point, ask the user.
 3. For a detect request, return the findings report described in Two jobs and stop.
-4. For an edit, make the minimum effective changes, run the grep passes in `eval.md`, then check the edited draft against `eval.md` yourself, including the structural checks.
-5. If any check or grep fails, fix the draft and run the checks again. Do not claim the rules were applied until every check passes.
+4. For an edit, make the minimum effective changes, run every search in `eval.md` under Mechanical passes, then check the edited draft against `eval.md` yourself, including the structural checks and a final grammar read.
+5. If any check or search fails, judge context-dependent hits, fix the draft, and run the checks again. A clean search covers only the patterns it names and does not replace the checklist. Do not claim the rules were applied until every check passes.
 6. Output the full edited draft and a short **What changed** section.
