@@ -84,7 +84,7 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 **Binary contrasts.** "This is not X. It's Y." / "The question isn't X, it's Y." / "It's not just X but Y." State Y directly. "The question isn't the model. It's the eval." becomes "The eval matters more than the model."
 
-**Trailing negation tags.** "X, not Y," "not a clean comparison," "not apples-to-apples," "not a fair comparison." Delete the tag. If a fact disappears, name the missing hardware, row, or number instead. "Those are Basalt runs, not llama.cpp" becomes "Those are Basalt runs." "128GB DDR4 buys capacity, not bandwidth" becomes "128GB DDR4 adds capacity; bandwidth stays the same."
+**Trailing negation tags.** "X, not Y," "not a clean comparison," "not apples-to-apples," "not a fair comparison." Delete the tag. If a fact disappears, name the missing hardware, row, or number instead. "Those are Basalt runs, not llama.cpp" becomes "Those are Basalt runs," because naming the runtime already rules out llama.cpp. "128GB DDR4 buys capacity, not bandwidth" becomes "128GB DDR4 adds capacity; bandwidth stays the same."
 
 **Throat-clearing openers.** "Here's the thing," "Here's what I mean," "Let me be clear," "I'll be honest," "The uncomfortable truth is." Cut them and state the point.
 
@@ -102,7 +102,7 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 **Vague verdicts.** "DDR4 is the part that hurts," "This is where it falls apart," "That is the catch." Replace the verdict with the specific mechanism or consequence already in the draft. "DDR4 is the part that hurts. 128GB DDR4 buys capacity, not bandwidth." becomes "128GB DDR4 adds capacity; bandwidth stays the same." If the draft supplies no mechanism or consequence, ask the writer instead of inventing one.
 
-**Vacuous benefits.** "and you keep the second slot free," "so you keep your options open," "which gives you room to grow." Delete clauses that state an automatic consequence or a benefit with no concrete capability, cost, or constraint. "It does 300-400 tok/s in Basalt, and you keep the second slot free." becomes "It does 300-400 tok/s in Basalt." If the draft names an upgrade path, state the step: "The x8/x8 board leaves a second slot for another 5060 Ti."
+**Vacuous benefits.** "and you keep the second slot free," "so you keep your options open," "which gives you room to grow." Delete clauses that state an automatic consequence or a benefit with no concrete capability, cost, or constraint. "One card does 300-400 tok/s in Basalt, and you keep the second slot free" becomes "One card does 300-400 tok/s in Basalt," because one card already leaves the second slot free. If the draft names an upgrade path, state the step: "The x8/x8 board leaves a second slot for another 5060 Ti."
 
 **Boundary-flagging qualifiers.** Cut clauses that announce a caveat, a limit, or a plain statement instead of stating it: "and I want to mark that boundary plainly," "to be precise here," "let me be clear on the scope." Keep the caveat itself and delete the announcement. "One finding from my testing does not explain your run, and I want to mark that boundary plainly" becomes "One finding from my testing does not explain your run."
 
