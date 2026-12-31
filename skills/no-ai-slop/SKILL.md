@@ -72,7 +72,7 @@ Redundant modifiers: very unique, completely finished, absolutely essential, ext
 
 Often-empty adverbs: just, literally, honestly, simply, actually, truly, fundamentally, importantly, crucially, inherently, inevitably. Cut them when they add nothing. Keep them when they carry emphasis, uncertainty, contrast, or the writer's natural spoken rhythm. "Just two people showed up" keeps just. "I just wanted to check in" does not.
 
-Empty credibility adjectives: real, genuine, proper, true, actual, serious. Cut them when they only insist the noun is legitimate: "a real 32GB card" becomes "a 32GB card"; "a board with real x8/x8" becomes "a board that runs both slots at x8 from the CPU"; "genuine x8/x8" becomes "x8/x8"; "proper bifurcation" becomes "bifurcation"; "true dual-GPU" becomes "dual-GPU." Keep the adjective only when it draws a concrete contrast, such as real versus virtual, real-time, actual versus expected, true or false, a proper subset, or a serious injury.
+Empty credibility adjectives: real, genuine, proper, true, actual, serious. Cut them when they only insist the noun is legitimate: "a real 32GB card" becomes "a 32GB card"; "a board with real x8/x8" becomes "a board with x8/x8"; "genuine x8/x8" becomes "x8/x8"; "proper bifurcation" becomes "bifurcation"; "true dual-GPU" becomes "dual-GPU." Keep the adjective only when it draws a concrete contrast, such as real versus virtual, real-time, actual versus expected, true or false, a proper subset, or a serious injury.
 
 Vague placeholder nouns such as core, element, factor, aspect, and piece. Cut them when a concrete noun names the actual subject: "Its Q4 core is about 25GB" becomes "Its Q4 model is about 25GB." Keep core where it names a literal hardware core, such as a CPU core, GPU core, or Tensor core.
 
@@ -84,7 +84,7 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 **Binary contrasts.** "This is not X. It's Y." / "The question isn't X, it's Y." / "It's not just X but Y." State Y directly. "The question isn't the model. It's the eval." becomes "The eval matters more than the model."
 
-**Trailing negation tags.** "X, not Y," "not a clean comparison," "not apples-to-apples," "not a fair comparison." Delete the tag. If a fact disappears, name the missing hardware, row, or number instead. "Those are Basalt runs, not llama.cpp" becomes "Basalt runs use Basalt's own packs and drafters." "128GB DDR4 buys capacity, not bandwidth" becomes "128GB DDR4 adds capacity; bandwidth stays the same."
+**Trailing negation tags.** "X, not Y," "not a clean comparison," "not apples-to-apples," "not a fair comparison." Delete the tag. If a fact disappears, name the missing hardware, row, or number instead. "Those are Basalt runs, not llama.cpp" becomes "Those are Basalt runs." "128GB DDR4 buys capacity, not bandwidth" becomes "128GB DDR4 adds capacity; bandwidth stays the same."
 
 **Throat-clearing openers.** "Here's the thing," "Here's what I mean," "Let me be clear," "I'll be honest," "The uncomfortable truth is." Cut them and state the point.
 
@@ -100,9 +100,9 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 **Interpretive metadiscourse.** Cut lines that step outside the subject to tell the reader what to notice, how much weight to give it, or how to interpret the prose: "That last part matters more than it sounds," "The key point is," "As you can see," "This distinction matters," "It shows what X can do," "This tells us," "which makes it a strong choice," and redundant "In other words." If the point is clear, delete the aside. Otherwise, replace it with support or facts already in the content.
 
-**Vague verdicts.** "DDR4 is the part that hurts," "This is where it falls apart," "That is the catch." Replace the verdict with the specific mechanism or consequence already in the draft. "DDR4 is the part that hurts. 128GB DDR4 buys capacity, not bandwidth." becomes "DDR4's dual-channel bandwidth limits decode speed, so 128GB adds capacity without adding bandwidth." If the draft supplies no mechanism or consequence, ask the writer instead of inventing one.
+**Vague verdicts.** "DDR4 is the part that hurts," "This is where it falls apart," "That is the catch." Replace the verdict with the specific mechanism or consequence already in the draft. "DDR4 is the part that hurts. 128GB DDR4 buys capacity, not bandwidth." becomes "128GB DDR4 adds capacity; bandwidth stays the same." If the draft supplies no mechanism or consequence, ask the writer instead of inventing one.
 
-**Vacuous benefits.** "and you keep the second slot free," "so you keep your options open," "which gives you room to grow." Delete clauses that state an automatic consequence or a benefit with no concrete capability, cost, or constraint. "It does 300-400 tok/s in Basalt, and you keep the second slot free." becomes "It does 300-400 tok/s in Basalt." If the upgrade path matters, name the step: "The x8/x8 board leaves a second slot for another 5060 Ti."
+**Vacuous benefits.** "and you keep the second slot free," "so you keep your options open," "which gives you room to grow." Delete clauses that state an automatic consequence or a benefit with no concrete capability, cost, or constraint. "It does 300-400 tok/s in Basalt, and you keep the second slot free." becomes "It does 300-400 tok/s in Basalt." If the draft names an upgrade path, state the step: "The x8/x8 board leaves a second slot for another 5060 Ti."
 
 **Boundary-flagging qualifiers.** Cut clauses that announce a caveat, a limit, or a plain statement instead of stating it: "and I want to mark that boundary plainly," "to be precise here," "let me be clear on the scope." Keep the caveat itself and delete the announcement. "One finding from my testing does not explain your run, and I want to mark that boundary plainly" becomes "One finding from my testing does not explain your run."
 
@@ -140,7 +140,7 @@ These patterns are defaults, not overrides. Where a pattern below conflicts with
 
 Bad: "Those are Basalt runs with its own NVFP4/MXFP4 packs and drafters, not llama.cpp. Basalt is Blackwell-only, so no R9700 and no Strix Halo on that list. It shows what the 5060 Ti can do with supported packs, not a clean GPU comparison."
 
-Better: "Basalt runs use Basalt's own NVFP4/MXFP4 packs and drafters. Basalt only runs on Blackwell, so the list has no R9700 or Strix Halo rows."
+Better: "The 5060 Ti runs use Basalt and its own NVFP4/MXFP4 packs and drafters. Basalt only runs on Blackwell, so the list has no R9700 or Strix Halo rows."
 
 The bad version circles the same limitation three times: first through "not llama.cpp," then through the missing R9700 and Strix Halo rows, then through "not a clean GPU comparison." Its last sentence interprets the rows instead of adding a fact, and the singular "its" has no clear antecedent. The edit keeps the facts and drops the repeated caveat and interpretive tail.
 
